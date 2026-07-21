@@ -1,0 +1,32 @@
+{
+  "_comment": "AI Discord Bot Configuration",
+  "_note": "Environment variables override these values. This file is optional.",
+
+  "discord_token": "",
+  "openai_api_key": "",
+  "openai_base_url": "https://api.openai.com/v1",
+  "openai_model": "gpt-3.5-turbo",
+
+  "ai_system_prompt": "You are a helpful assistant on a Discord server. Keep responses concise, friendly, and appropriate for all ages.",
+  "ai_max_history": 10,
+
+  "prefix": "/",
+  "owner_ids": [],
+
+  "bad_words": [
+    "badword1",
+    "badword2",
+    "spamlink"
+  ],
+  "auto_delete_bad_words": true,
+
+  "daily_coins": 100,
+  "coin_name": "🪙 Coins",
+
+  "music_volume": 0.5,
+
+  "welcome_enabled": true,
+  "welcome_channel_name": "welcome",
+
+  "log_channel_name": "mod-logs"
+}
